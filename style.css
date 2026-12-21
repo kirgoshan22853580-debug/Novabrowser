@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root{color-scheme:dark;--bg:#080b14;--panel:rgba(20,27,45,.72);--line:rgba(160,180,255,.14);--muted:#8c96b3;--text:#f4f6ff;--accent:#8c7bff;--cyan:#62d9ff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 20%,#172044 0%,#0b1020 42%,#070910 100%);color:var(--text);font-family:'DM Sans',sans-serif}
+button,input{font:inherit}
+button{color:inherit;cursor:pointer}
+.app-shell{min-height:100vh;display:flex;flex-direction:column;max-width:1600px;margin:auto;padding:0 28px}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.06)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:white;font:700 19px 'Space Grotesk',sans-serif;letter-spacing:2px}
+.brand small{font:600 9px 'DM Sans',sans-serif;letter-spacing:2px;color:#7783a8;margin-left:-5px;margin-top:12px}
+.brand-mark{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#a18bff,#55d9ff);color:#080b14;font-weight:800;box-shadow:0 0 25px #8c7bff66}
+.window-actions{display:flex;gap:7px}.window-actions i{width:8px;height:8px;border-radius:50%;background:#68708b}
+main{flex:1;display:flex;flex-direction:column;min-height:calc(100vh - 120px)}
+.hero{position:relative;flex:1;display:grid;place-items:center;overflow:hidden;min-height:570px}
+.hero-content{position:relative;z-index:1;width:min(650px,100%);text-align:center;margin-top:-25px}
+.nova-logo{width:76px;height:76px;margin:0 auto 24px;border-radius:25px;display:grid;place-items:center;font:700 43px 'Space Grotesk';color:#08101c;background:linear-gradient(145deg,#b3a2ff,#62e2ff);box-shadow:0 0 65px #7f7aff55, inset 0 1px 2px #fff}
+.eyebrow{font-size:10px;letter-spacing:4px;color:#8f9cbd;font-weight:700}
+h1{font:600 clamp(38px,7vw,64px) 'Space Grotesk',sans-serif;letter-spacing:-2px;margin:12px 0 5px}
+.subtitle{margin:0 0 32px;color:#aab3cd;font-size:15px}
+.search-form{height:64px;border:1px solid rgba(170,183,255,.25);background:rgba(14,19,34,.78);backdrop-filter:blur(20px);border-radius:19px;display:flex;align-items:center;padding:7px 8px 7px 20px;box-shadow:0 15px 55px #0006,0 0 30px #8177ff12}
+.search-icon{font-size:28px;color:#8e9abb;transform:rotate(-20deg);margin-right:12px}
+.search-form input,.address-form input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;font-size:15px}
+.search-form input::placeholder{color:#77819e}
+.search-form button{width:48px;height:48px;border:0;border-radius:14px;background:linear-gradient(135deg,#9a86ff,#61d9ff);color:#09101c;font-size:23px;font-weight:700}
+.quick-links{display:flex;justify-content:center;gap:13px;margin-top:27px;flex-wrap:wrap}
+.quick-links button{width:94px;padding:13px 8px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.035);display:flex;align-items:center;flex-direction:column;gap:9px;color:#aeb8d4;transition:.2s}
+.quick-links button:hover{transform:translateY(-4px);background:#ffffff0d;border-color:#9c91ff66;color:white}
+.quick-links b{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:#fff;color:#161923;font-size:17px}
+.quick-links .yt{background:#ff334d;color:white}.quick-links .wiki{background:#e8edf5}.quick-links .git{background:#252b3b;color:white}
+.quick-links span{font-size:11px}.hint{font-size:11px;color:#66718f;margin-top:28px}
+.orb{position:absolute;border-radius:50%;filter:blur(1px);pointer-events:none}
+.orb-one{width:440px;height:440px;left:-250px;top:15%;background:radial-gradient(circle,#5145b322,transparent 70%)}
+.orb-two{width:500px;height:500px;right:-260px;bottom:0;background:radial-gradient(circle,#3c9cbd1c,transparent 70%)}
+.bottom-panel{height:43px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.06);color:#73809f;font-size:10px;letter-spacing:1px}
+.bottom-panel>div{display:flex;align-items:center;gap:9px;letter-spacing:0;font-size:11px}
+.status-dot{width:6px;height:6px;border-radius:50%;background:#66e2b2;box-shadow:0 0 9px #66e2b2}
+.bottom-panel b{color:#8e83ff;margin:0 5px}
+.browser-view{flex:1;min-height:500px;display:flex;flex-direction:column;padding:18px 0}
+.toolbar{height:58px;display:flex;align-items:center;gap:8px;padding:7px 10px;background:var(--panel);border:1px solid var(--line);border-radius:17px;backdrop-filter:blur(18px)}
+.tool-btn{width:36px;height:36px;border:0;border-radius:11px;background:#ffffff0a;color:#c5cce0;font-size:20px}
+.tool-btn:hover{background:#ffffff18}.address-form{height:40px;display:flex;align-items:center;gap:10px;flex:1;padding:0 6px 0 13px;border:1px solid #ffffff12;background:#080d1a99;border-radius:12px;color:#8792b0}
+.address-form input{font-size:13px}.address-form button{border:0;border-radius:9px;padding:8px 13px;background:#8e83ff;color:#090d18;font-size:11px;font-weight:700}
+.frame-wrap{position:relative;flex:1;margin-top:13px;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#fff;min-height:420px}
+#webFrame{width:100%;height:100%;min-height:420px;border:0;background:white}
+.frame-notice{display:none;position:absolute;inset:0;background:#0d1323;color:#f4f6ff;text-align:center;align-items:center;justify-content:center;flex-direction:column;padding:25px}
+.frame-notice.show{display:flex}.notice-icon{font-size:38px;color:#9e90ff}.frame-notice h2{font:600 23px 'Space Grotesk';margin:15px 0 8px}.frame-notice p{max-width:420px;color:#9ba7c4;font-size:13px;line-height:1.6}.frame-notice button{margin-top:13px;padding:12px 18px;border:0;border-radius:12px;background:linear-gradient(120deg,#a18bff,#65dfff);color:#08101a;font-weight:700}
+.hidden{display:none!important}
+@media(max-width:600px){.app-shell{padding:0 14px}.topbar{height:62px}.hero{min-height:calc(100vh - 125px)}.hero-content{margin-top:-15px}.nova-logo{width:66px;height:66px}.search-form{height:58px;padding-left:14px}.search-form button{width:43px;height:43px}.quick-links{gap:8px}.quick-links button{width:76px;padding:11px 5px}.toolbar{gap:5px;padding:6px}.tool-btn{width:31px;height:34px}.home-tool{display:none}.address-form{gap:5px;padding-left:8px}.address-form button{padding:8px;font-size:10px}.bottom-panel{font-size:8px}.browser-view{padding:12px 0}}

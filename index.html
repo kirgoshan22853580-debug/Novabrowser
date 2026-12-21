@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b14" />
+  <title>NOVA Browser</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" id="homeButton" aria-label="NOVA Browser — домой">
+        <span class="brand-mark">N</span><span>NOVA</span><small>BROWSER</small>
+      </a>
+      <div class="window-actions" aria-hidden="true"><i></i><i></i><i></i></div>
+    </header>
+
+    <main>
+      <section class="hero" id="homeView">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="hero-content">
+          <div class="nova-logo">N</div>
+          <p class="eyebrow">YOUR SPACE ON THE WEB</p>
+          <h1>Explore beyond.</h1>
+          <p class="subtitle">Твой интернет. Твои правила.</p>
+          <form class="search-form" id="searchForm">
+            <span class="search-icon">⌕</span>
+            <input id="addressInput" type="text" autocomplete="off" placeholder="Поиск или введите адрес сайта…" aria-label="Поиск или адрес сайта" />
+            <button type="submit" aria-label="Перейти">➜</button>
+          </form>
+          <div class="quick-links" id="quickLinks">
+            <button data-url="https://www.google.com"> <b>G</b><span>Google</span></button>
+            <button data-url="https://www.youtube.com"><b class="yt">▶</b><span>YouTube</span></button>
+            <button data-url="https://wikipedia.org"><b class="wiki">W</b><span>Wikipedia</span></button>
+            <button data-url="https://github.com"><b class="git">⌘</b><span>GitHub</span></button>
+          </div>
+          <p class="hint">Введите запрос или адрес сайта, чтобы начать</p>
+        </div>
+      </section>
+
+      <section class="browser-view hidden" id="browserView">
+        <div class="toolbar">
+          <button class="tool-btn" id="backBtn" title="Назад">←</button>
+          <button class="tool-btn" id="forwardBtn" title="Вперёд">→</button>
+          <button class="tool-btn" id="reloadBtn" title="Обновить">↻</button>
+          <button class="tool-btn home-tool" id="toolbarHome" title="Домой">⌂</button>
+          <form class="address-form" id="toolbarForm">
+            <span>⌕</span>
+            <input id="toolbarAddress" type="text" autocomplete="off" aria-label="Адрес сайта" />
+            <button type="submit">Перейти</button>
+          </form>
+          <button class="tool-btn" id="bookmarkBtn" title="Добавить в избранное">☆</button>
+        </div>
+        <div class="frame-wrap" id="frameWrap">
+          <iframe id="webFrame" title="Открытая веб-страница" referrerpolicy="no-referrer"></iframe>
+          <div class="frame-notice" id="frameNotice">
+            <div class="notice-icon">✦</div>
+            <h2>Этот сайт не разрешает встроенный просмотр</h2>
+            <p>Некоторые сайты блокируют открытие внутри других страниц. Это ограничение самого сайта, а не NOVA.</p>
+            <button id="openExternal">Открыть в новой вкладке ↗</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="bottom-panel">
+        <div><span class="status-dot"></span><span id="statusText">NOVA готова к работе</span></div>
+        <span>PRIVATE SPACE <b>•</b> WEB</span>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
